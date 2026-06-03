@@ -4,7 +4,7 @@ public class tempCodeRunnerFile {
 
     static void primeNum(int sum , int n){
         Scanner sc = new Scanner(System.in);
-        System.out.print();
+        System.out.println();
         for (int i = 0; i < n; i++) {
             int sub = sc.nextInt();
             sum += n;

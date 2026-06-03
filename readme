@@ -1,0 +1,104 @@
+# Data Structures & Algorithms (DSA) in Java 🚀
+
+Welcome to my personal Data Structures and Algorithms repository! This project serves as a comprehensive collection of fundamental and advanced computer science concepts implemented from scratch using **Java (JDK 17+)**. It is designed to track my learning, practice core engineering concepts, and prepare for technical interviews.
+
+---
+
+## 📂 Repository Structure
+
+The repository is logically organized by topic categories. Each topic directory contains pure Java source files alongside quick notes regarding optimal approaches.
+
+```text
+src/
+├── data_structures/          # Linear and Non-Linear Data Structures
+│   ├── arrays/
+│   ├── linkedlists/
+│   ├── stacks_queues/
+│   ├── trees/
+│   └── graphs/
+├── algorithms/               # Algorithmic Paradigms
+│   ├── sorting/
+│   ├── searching/
+│   ├── recursion_backtracking/
+│   ├── dynamic_programming/
+│   └── greedy/
+└── utils/                    # Common helper utilities (e.g., Print helpers)
+```
+
+---
+
+## 📊 Progress Dashboard
+
+I track my solved problems and topic coverage inside the interactive matrix below:
+
+### Data Structures
+
+
+| Category | Topics Covered | Status / Count |
+| :--- | :--- | :--- |
+| **Arrays & Strings** | Two Pointers, Sliding Window, Matrix Rotation | 🟢 Completed (15) |
+| **Linked Lists** | Singly, Doubly, Circular, Cycle Detection | 🟢 Completed (8) |
+| **Stacks & Queues** | Custom Array/LL Implementation, Monotonic Stack | 🟡 In Progress (5) |
+| **Trees** | Binary Tree Traversals, BST, AVL Trees | 🔴 Not Started |
+| **Graphs** | Adjacency List/Matrix, BFS, DFS, Dijkstra | 🔴 Not Started |
+
+### Algorithms
+
+
+| Paradigm | Topics Covered | Status / Count |
+| :--- | :--- | :--- |
+| **Sorting & Searching** | Merge Sort, Quick Sort, Binary Search variants | 🟢 Completed (10) |
+| **Recursion & Backtracking** | N-Queens, Subsets, Permutations | 🟡 In Progress (4) |
+| **Dynamic Programming** | Knapsack, LIS, Memoization vs Tabulation | 🔴 Not Started |
+
+---
+
+## 🛠️ Requirements & Setup
+
+### Prerequisites
+* **Java Development Kit (JDK)**: Version 17 or higher recommended.
+* **IDE/Editor**: IntelliJ IDEA, Eclipse, or VS Code with Java Extension Pack.
+
+### Running Locally
+To compile and test any specific problem implementation from your terminal:
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd YOUR_REPO_NAME
+   ```
+
+2. **Compile a Java file:**
+   ```bash
+   javac src/algorithms/sorting/MergeSort.java
+   ```
+
+3. **Run the executable class:**
+   ```bash
+   java src.algorithms.sorting.MergeSort
+   ```
+
+---
+
+## 🧠 Core Coding Principles Followed
+
+* **Time & Space Analysis**: Every file contains inline code comments documenting the explicit Big-O Worst-case, Best-case, and Average-case complexities.
+* **Clean Code**: Meaningful variable naming conventions, modular methods, and separation of concerns are applied across implementations.
+* **Zero Library Dependency**: Core structures (like Linked Lists, Stacks, Queues) are written natively from scratch rather than relying on `java.util.*` containers to reinforce fundamental logic.
+
+---
+
+## 🤝 Contributing
+
+Contributions, constructive feedback, or optimized solution submissions are welcome!
+1. Fork the project repository.
+2. Create a specific feature branch (`git checkout -b feature/OptimizedSolution`).
+3. Commit your modification changes safely (`git commit -m 'Add optimized solution for X'`).
+4. Push directly to your remote branch (`git push origin feature/OptimizedSolution`).
+5. Open a formal Pull Request against this repository.
+
+---
+
+## 📄 License
+
+This repository is licensed under the **MIT License**. Check out the `LICENSE` file for more details.
