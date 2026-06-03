@@ -1,3 +1,4 @@
+import java.util.Arrays;
 import java.util.Scanner;
 
 public class Array {
@@ -79,6 +80,10 @@ public class Array {
             }
         }
 
-
+        //  Shortcut to sort array.
+        int[] arr = {1, 2, 4, 6, 7, 5};
+        
+        Arrays.sort(arr);
+        System.out.println(Arrays.toString(arr));
     }
 }
